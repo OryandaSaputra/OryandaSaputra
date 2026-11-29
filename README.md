@@ -1,149 +1,262 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Oryanda Saputra — Software Developer" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Oryanda Saputra | Full-Stack Web Developer" width="100%" />
 </div>
 
-<h1 align="center">Hi, I'm Oryanda Saputra 👋</h1>
+<h1 align="center">Oryanda Saputra</h1>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=680&lines=Building+modern+web+applications;Turning+ideas+into+useful+software;Always+learning+and+improving" alt="Animated introduction" />
-  </a>
+  <strong>Full-Stack Web Developer</strong>
+  <br />
+  Building web applications, operational systems, and data-driven solutions.
 </p>
 
 <p align="center">
-  <a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-1E293B?style=for-the-badge&logo=readme&logoColor=white" alt="About me" /></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/TECH_STACK-1E293B?style=for-the-badge&logo=stackshare&logoColor=white" alt="Tech stack" /></a>
-  <a href="#featured-projects"><img src="https://img.shields.io/badge/PROJECTS-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
-  <a href="#github-activity"><img src="https://img.shields.io/badge/ACTIVITY-1E293B?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub activity" /></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/CONNECT-1E293B?style=for-the-badge&logo=maildotru&logoColor=white" alt="Connect" /></a>
+  <a href="https://www.oryanda.my.id/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/oryanda-saputra/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:oryandasaputra120504@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/OryandaSaputra">GitHub</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=OryandaSaputra&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/OryandaSaputra?label=FOLLOWERS&style=flat-square&color=7c3aed" alt="GitHub followers" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=900&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=30&amp;lines=Building+web+applications;Designing+operational+systems;Developing+data-driven+solutions" alt="Animated introduction" />
+</p>
+
+<p align="center">
+  <a href="#about-me">About</a>
+  &nbsp;·&nbsp;
+  <a href="#featured-projects">Projects</a>
+  &nbsp;·&nbsp;
+  <a href="#technical-skills">Tech Stack</a>
+  &nbsp;·&nbsp;
+  <a href="#experience-and-education">Experience</a>
+  &nbsp;·&nbsp;
+  <a href="#connect">Contact</a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a software developer interested in building useful, maintainable, and user-friendly digital products.
+I am a **Full-Stack Web Developer** with an Applied Bachelor's degree in Informatics Engineering from Politeknik Caltex Riau.
 
-- 💻 Focused on web application development and practical software solutions.
-- ⚛️ Working with JavaScript, TypeScript, React, and Next.js.
-- 🧩 Building backend features and data-driven applications with Node.js, PHP, Laravel, and relational databases.
-- 🛠️ Interested in clean code, application security, documentation, and reliable development workflows.
-- 🌱 Always learning, experimenting, and improving through hands-on projects.
+I focus on developing web applications and information systems that help teams manage workflows, organize data, and access operational insights more effectively.
 
-> I enjoy turning real-world problems into software that is clear, useful, and maintainable.
+My technical experience covers frontend and backend development, database management, application workflows, role-based access, and data visualization.
 
-## 🧰 Tech Stack
+During my internship at **PT Perkebunan Nusantara IV Regional III**, I contributed to an internal web application for monitoring fertilizer planning, realization, and rainfall data.
 
-The icons below are loaded from Skill Icons. Select an icon row to open the icon catalog.
+- **Location:** Pekanbaru, Riau, Indonesia
+- **Professional Focus:** Full-Stack Web Development
+- **Interests:** Web Applications, Information Systems, and Data Visualization
 
-**Languages**
+---
 
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,php&perline=8" alt="JavaScript, TypeScript, PHP" />
-  </a>
-</p>
+## Featured Projects
 
-**Frontend**
+A selection of projects that demonstrates my experience in developing practical software solutions.
 
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&perline=8" alt="HTML, CSS, React, Next.js, Tailwind CSS" />
-  </a>
-</p>
+### 01. Dashboard Monitoring Pemupukan dan Curah Hujan
 
-**Backend & Database**
+**PT Perkebunan Nusantara IV Regional III**
 
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,laravel,postgres,prisma,mysql&perline=8" alt="Node.js, Laravel, PostgreSQL, Prisma, MySQL" />
-  </a>
-</p>
+`Professional Internship` · `September 2025 – January 2026`
 
-**Tools**
+Contributed to an internal web application that supports fertilizer monitoring, operational planning, and rainfall data management.
 
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=8" alt="Git, GitHub, Visual Studio Code" />
-  </a>
-</p>
+**Key Contributions**
 
-## 🚀 Featured Projects
+- Developed dashboards for monitoring fertilizer plans and actual implementation.
+- Built interactive charts, tables, and hierarchical filters.
+- Implemented fertilizer planning and realization management features.
+- Developed rainfall monitoring and monthly data visualization.
+- Supported Excel data import, validation, and Excel/PDF report exports.
+- Contributed to activity logging and application access management.
 
-A few repositories that represent the technologies and application areas I'm exploring:
+**Technology Stack**
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🌐 PersonalWeb</h3>
-      <p>Personal portfolio project built on Next.js, React, and TypeScript. The repository documents the foundation and planned portfolio architecture.</p>
-      <a href="https://github.com/OryandaSaputra/PersonalWeb">
-        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View PersonalWeb repository" />
-      </a>
-    </td>
-    <td width="50%">
-      <h3>📦 Inventaris_Pupuk</h3>
-      <p>Inventory application starter using Next.js, Prisma, PostgreSQL, and Auth.js, with role-based access concepts.</p>
-      <a href="https://github.com/OryandaSaputra/Inventaris_Pupuk">
-        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Inventaris Pupuk repository" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>⚡ Laravel11-Inertia-React</h3>
-      <p>A Laravel 11 and React starter project with installation notes for local development.</p>
-      <a href="https://github.com/OryandaSaputra/Laravel11-Inertia-React">
-        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="View Laravel Inertia React repository" />
-      </a>
-    </td>
-    <td width="50%">
-      <h3>🔎 More Projects</h3>
-      <p>Explore the rest of my public repositories, experiments, and ongoing work.</p>
-      <a href="https://github.com/OryandaSaputra?tab=repositories">
-        <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-334155?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
-      </a>
-    </td>
-  </tr>
-</table>
+`Next.js` `React` `TypeScript` `Prisma ORM` `PostgreSQL` `Tailwind CSS` `shadcn/ui`
 
-## 📊 GitHub Activity
+[View Portfolio Case Study](https://www.oryanda.my.id/projects/dashboard-monitoring-pemupukan-dan-curah-hujan)
+
+*The public portfolio provides the project overview. Internal source code is not linked here.*
+
+### 02. Sistem Pengelolaan Kegiatan Ekstrakurikuler
+
+**SMAN 2 Pekanbaru**
+
+`Academic Information System` · `Full-Stack Web Developer`
+
+Developed a web-based information system to support extracurricular activity management and administrative workflows.
+
+**Key Features**
+
+- Role-based dashboards for six types of users.
+- Extracurricular registration and membership management.
+- Training schedules and attendance tracking.
+- Activity proposal submission and approval workflows.
+- Activity reporting and financial information management.
+- Announcements and activity notifications.
+
+The project followed an iterative **Prototyping Method**, involving stakeholder communication, system design, prototype evaluation, and continuous refinement.
+
+[View Portfolio Case Study](https://www.oryanda.my.id/projects/sistem-pengelolaan-kegiatan-ekstrakurikuler)
+
+### 03. SI-KATIK: Batik Motif Identification System
+
+**Computer Vision and Deep Learning**
+
+`Academic Project` · `Full-Stack Development`
+
+Developed a web application that identifies five Indonesian batik motifs using Convolutional Neural Networks (CNN) and Transfer Learning with MobileNetV2.
+
+**Key Features**
+
+- Image upload and preview.
+- Automated classification of five batik motifs.
+- Confidence score visualization.
+- REST API integration between frontend and backend.
+- Cultural information about identified batik motifs.
+
+**Technology Stack**
+
+`Python` `TensorFlow` `Keras` `MobileNetV2` `Flask` `React` `Vite` `Tailwind CSS`
+
+The project report records **95% test accuracy** on a test set of 272 images. This figure is reported from the project documentation and has not been independently reproduced for this profile.
+
+[View GitHub Repository](https://github.com/OryandaSaputra/sistem-klasifikasi-batik)
+
+---
+
+## Technical Skills
+
+Technologies and tools I use across web development, application engineering, and technical projects.
+
+### Languages & Markup
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=OryandaSaputra&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OryandaSaputra&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,py&amp;perline=6&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, PHP, and Python" />
+</p>
+
+### Frontend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&amp;perline=3&amp;theme=dark" alt="React, Next.js, and Tailwind CSS" />
+</p>
+
+Additional technologies: Inertia.js and shadcn/ui.
+
+### Backend and Database
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=laravel,mysql,postgres,prisma&amp;perline=4&amp;theme=dark" alt="Laravel, MySQL, PostgreSQL, and Prisma" />
+</p>
+
+### Development Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&amp;perline=4&amp;theme=dark" alt="Git, GitHub, Postman, and Visual Studio Code" />
+</p>
+
+### Application Development
+
+- **Authentication:** Auth.js
+- **Data Validation:** Zod
+- **Data Visualization:** Recharts
+
+### Project-Specific Technologies
+
+- **Machine Learning:** TensorFlow and Keras.
+- **Computer Vision:** CNN and MobileNetV2.
+- **Python Backend:** Flask.
+
+### Networking Fundamentals
+
+- MikroTik Configuration
+- TCP/IP
+- Network Troubleshooting
+
+---
+
+## Experience and Education
+
+### Professional Experience
+
+**Full-Stack Web Developer Intern**
+
+PT Perkebunan Nusantara IV Regional III
+
+`September 2025 – January 2026`
+
+Contributed to the development of internal web applications for fertilizer monitoring, rainfall analysis, and operational data management.
+
+### Organizational Experience
+
+**Chairperson**
+
+UKM Computer Security Incident Response Team (CSIRT)
+
+`August 2024 – July 2025`
+
+Led organizational programs in cybersecurity, coordinated committee activities, and facilitated collaboration with campus organizations and external IT communities.
+
+**Head of Facilities and Infrastructure**
+
+UKM Computer Security Incident Response Team (CSIRT)
+
+`July 2023 – August 2024`
+
+Managed technical facilities and equipment to support organizational training, simulations, and activities.
+
+### Education
+
+**Politeknik Caltex Riau**
+
+Applied Bachelor's Degree in Informatics Engineering
+
+`2022 – 2026`
+
+---
+
+## Certifications
+
+| Certification | Issuing Organization | Validity |
+|---|---|---|
+| MikroTik Certified Network Associate (MTCNA) | MikroTik | July 2024 – July 2027 |
+| Junior Network Administrator | Lembaga Sertifikasi Profesi (LSP) | August 2026 – August 2029 |
+
+---
+
+## Connect
+
+I am open to professional opportunities and collaborations in web development and software engineering.
+
+Feel free to reach out through the following platforms.
+
+<p align="center">
+  <a href="https://www.oryanda.my.id/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Personal Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/oryanda-saputra/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn Profile" />
+  </a>
+  <a href="mailto:oryandasaputra120504@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Contact" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=OryandaSaputra&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-<details>
-  <summary><b>✨ A little more about how I work</b></summary>
-  <br />
-
-  - I value readable code and clear project structure.
-  - I prefer documenting setup steps so projects are easier to run and maintain.
-  - I like building applications that connect frontend experiences, backend logic, and data.
-  - I keep learning by shipping projects and improving them over time.
-</details>
-
-## 🤝 Connect
-
-<p>
   <a href="https://github.com/OryandaSaputra">
-    <img src="https://img.shields.io/badge/GitHub-OryandaSaputra-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-  <a href="https://github.com/OryandaSaputra?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-2563EB?style=for-the-badge&logo=github" alt="Public repositories" />
+    <img src="https://img.shields.io/badge/GitHub-Explore_Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repositories" />
   </a>
 </p>
 
+---
+
 <p align="center">
-  <i>Thanks for visiting my profile. Feel free to explore my repositories!</i>
+  <strong>Thanks for visiting my profile!</strong>
+  <br />
+  Always learning, building, and improving through meaningful software projects.
 </p>
